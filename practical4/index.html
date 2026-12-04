@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Essential viewport tag for Media Queries to work on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Webpage - SIT Nagpur</title>
+
+    <!-- 1. EXTERNAL CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- 2. INTERNAL CSS -->
+    <style>
+        .hero-banner {
+            background-color: #ffffff;
+            padding: 2rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .cta-button {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.65rem 1.4rem;
+            background-color: #991b1b;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .cta-button:hover {
+            background-color: #7f1d1d;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Flexbox Navigation Bar (Styled via External CSS) -->
+    <header class="navbar">
+        <div class="logo">
+            <h2>SIT Nagpur</h2>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#tracks">Honours Tracks</a></li>
+                <li><a href="#lab">Tinker Lab</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Hero Section (Styled via Internal CSS + Inline CSS) -->
+        <section id="about" class="hero-banner">
+            <!-- 3. INLINE CSS applied directly to the heading -->
+            <h1 style="color: #991b1b; font-size: 2rem; margin-bottom: 0.5rem;">
+                Symbiosis Institute of Technology, Nagpur
+            </h1>
+            <p>Empowering B.Tech. Computer Science &amp; Engineering students through innovation and hands-on learning.</p>
+            <a href="#tracks" class="cta-button">Explore Specializations</a>
+        </section>
+
+        <!-- Flexbox Responsive Cards Section (Styled via External CSS & Media Queries) -->
+        <section id="tracks" style="margin-top: 2.5rem;">
+            <h2 style="text-align: center; color: #1e293b;">B.Tech. CSE Honours Tracks</h2>
+
+            <div class="card-container">
+                <article class="card">
+                    <h3>AI &amp; Machine Learning</h3>
+                    <p>Focuses on neural networks, computer vision, and natural language processing with industry-aligned projects.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Cyber Security &amp; AIoT</h3>
+                    <p>Covers network defense, cryptography, blockchain, and smart embedded Internet of Things architectures.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Data Science &amp; Cloud</h3>
+                    <p>Hands-on training in big data analytics, cloud deployment, and scalable distributed computing.</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>&copy; 2026 Symbiosis Institute of Technology (SIT), Nagpur | Tinker Lab Experiment 4</p>
+    </footer>
+
+</body>
+</html>
