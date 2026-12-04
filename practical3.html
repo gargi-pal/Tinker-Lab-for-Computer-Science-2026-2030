@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form - SIT Nagpur</title>
+</head>
+<body>
+
+    <!-- Semantic Header -->
+    <header>
+        <h1>Symbiosis Institute of Technology (SIT), Nagpur</h1>
+        <p><strong>B.Tech. Student Registration Portal (Academic Year 2026–27)</strong></p>
+        <p><small>Fields marked with <span aria-hidden="true">*</span> are required.</small></p>
+    </header>
+
+    <hr>
+
+    <!-- Semantic Main Content -->
+    <main>
+        <section aria-labelledby="form-heading">
+            <h2 id="form-heading">New Student Registration Form</h2>
+
+            <form action="#" method="post" enctype="multipart/form-data">
+
+                <!-- Group 1: Personal Details -->
+                <fieldset>
+                    <legend><strong>1. Personal Information</strong></legend>
+
+                    <p>
+                        <label for="full-name">Full Name (as per 12th Marksheet): *</label><br>
+                        <input type="text" id="full-name" name="full_name" 
+                               placeholder="e.g., Aarav Sharma" 
+                               minlength="3" maxlength="60" required>
+                    </p>
+
+                    <p>
+                        <label for="dob">Date of Birth: *</label><br>
+                        <input type="date" id="dob" name="dob" 
+                               min="2000-01-01" max="2010-12-31" required>
+                    </p>
+
+                    <p>
+                        <span>Gender: *</span><br>
+                        <input type="radio" id="male" name="gender" value="Male" required>
+                        <label for="male">Male</label>
+
+                        <input type="radio" id="female" name="gender" value="Female">
+                        <label for="female">Female</label>
+
+                        <input type="radio" id="other" name="gender" value="Other">
+                        <label for="other">Other</label>
+                    </p>
+
+                    <p>
+                        <label for="blood-group">Blood Group:</label><br>
+                        <select id="blood-group" name="blood_group">
+                            <option value="">-- Select Blood Group --</option>
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <!-- Group 2: Contact & Address Details -->
+                <fieldset>
+                    <legend><strong>2. Contact &amp; Address Details</strong></legend>
+
+                    <p>
+                        <label for="email">Personal Email ID: *</label><br>
+                        <input type="email" id="email" name="email" 
+                               placeholder="student@example.com" required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Mobile Number (10 digits): *</label><br>
+                        <input type="tel" id="phone" name="phone" 
+                               placeholder="9876543210" 
+                               pattern="[0-9]{10}" 
+                               title="Enter a valid 10-digit mobile number" required>
+                    </p>
+
+                    <p>
+                        <label for="portfolio">GitHub / LinkedIn Profile URL (Optional):</label><br>
+                        <input type="url" id="portfolio" name="portfolio" 
+                               placeholder="https://github.com/username">
+                    </p>
+
+                    <p>
+                        <label for="address">Permanent Residential Address: *</label><br>
+                        <textarea id="address" name="address" rows="3" cols="45" 
+                                  placeholder="House/Flat No., Street, Landmark" required></textarea>
+                    </p>
+
+                    <p>
+                        <label for="city">City / District: *</label><br>
+                        <input type="text" id="city" name="city" 
+                               list="city-suggestions" placeholder="e.g., Nagpur" required>
+                        <!-- HTML5 Datalist for Autocomplete Suggestions -->
+                        <datalist id="city-suggestions">
+                            <option value="Nagpur">
+                            <option value="Pune">
+                            <option value="Mumbai">
+                            <option value="Nashik">
+                            <option value="Amravati">
+                        </datalist>
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <!-- Group 3: Academic & Programme Selection -->
+                <fieldset>
+                    <legend><strong>3. Academic &amp; Programme Details</strong></legend>
+
+                    <p>
+                        <label for="prn">SIU Application / PRN Number: *</label><br>
+                        <input type="text" id="prn" name="prn" 
+                               placeholder="e.g., 26070122001" 
+                               pattern="[0-9]{11}" 
+                               title="Enter your 11-digit SIU PRN/Application number" required>
+                    </p>
+
+                    <p>
+                        <label for="percentage">12th / Diploma Aggregate Percentage (%): *</label><br>
+                        <input type="number" id="percentage" name="percentage" 
+                               min="45" max="100" step="0.01" 
+                               placeholder="e.g., 84.50" required>
+                    </p>
+
+                    <p>
+                        <label for="honours">Preferred B.Tech. CSE Honours Track: *</label><br>
+                        <select id="honours" name="honours_track" required>
+                            <option value="">-- Choose Honours Specialization --</option>
+                            <option value="aiml">Artificial Intelligence &amp; Machine Learning (AI &amp; ML)</option>
+                            <option value="cyber">Cyber Security &amp; AIoT</option>
+                            <option value="datascience">Data Science &amp; Cloud Computing</option>
+                            <option value="general">Core Computer Science &amp; Engineering</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <span>Technical Clubs &amp; Activities Interested In (Select all that apply):</span><br>
+                        <input type="checkbox" id="tinker" name="clubs" value="Tinker Lab">
+                        <label for="tinker">Tinker Lab &amp; IoT Club</label><br>
+
+                        <input type="checkbox" id="coding" name="clubs" value="Coding Club">
+                        <label for="coding">Competitive Coding &amp; Hackathon Club</label><br>
+
+                        <input type="checkbox" id="data" name="clubs" value="Data Cyclone">
+                        <label for="data">Data Cyclone (Analytics Community)</label><br>
+
+                        <input type="checkbox" id="sports" name="clubs" value="Enthusia Sports">
+                        <label for="sports">Sports &amp; Cultural Committee</label>
+                    </p>
+
+                    <p>
+                        <label for="photo">Upload Passport Size Photograph (JPG/PNG): *</label><br>
+                        <input type="file" id="photo" name="student_photo" 
+                               accept=".jpg, .jpeg, .png" required>
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <!-- Declaration & Submit Actions -->
+                <fieldset>
+                    <legend><strong>4. Declaration &amp; Submission</strong></legend>
+
+                    <p>
+                        <input type="checkbox" id="declaration" name="declaration" required>
+                        <label for="declaration">
+                            I hereby declare that all the information provided above is true and accurate to the best of my knowledge. *
+                        </label>
+                    </p>
+
+                    <p>
+                        <button type="submit">Submit Registration</button>
+                        <button type="reset">Clear Form</button>
+                    </p>
+                </fieldset>
+
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <!-- Semantic Footer -->
+    <footer>
+        <p><small>&copy; 2026 Symbiosis Institute of Technology (SIT), Wathoda, Nagpur. All Rights Reserved.</small></p>
+    </footer>
+
+</body>
+</html>
